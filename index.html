@@ -16,6 +16,16 @@ header,main,footer{max-width:980px;margin:auto;padding:24px}header{text-align:ce
 .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:20px}.card h3{margin-top:0;color:var(--accent)}
 section{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px;margin:20px 0}
 a.btn{display:inline-block;background:var(--accent2);color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:12px 26px}
+button.dl{display:inline-block;font:inherit;cursor:pointer;border:0;background:var(--accent);color:#fff;text-decoration:none;font-weight:700;border-radius:12px;padding:10px 20px;margin-top:8px}
+button.dl:focus-visible,a.btn:focus-visible{outline:3px solid var(--accent2);outline-offset:2px}
+.meta{color:var(--muted);font-size:.9rem}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:center;margin:18px 0}
+.toolbar input,.toolbar select,.calc input{padding:10px 14px;border:1px solid var(--border);border-radius:10px;background:var(--card);color:var(--text);font:inherit}
+.langbtn,.catbtn{padding:8px 16px;border:1px solid var(--border);border-radius:999px;background:var(--card);color:var(--text);font:inherit;font-weight:700;cursor:pointer}
+.langbtn[aria-pressed="true"],.catbtn[aria-pressed="true"]{background:var(--accent);color:#fff}
+.calc{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.calc label{display:flex;flex-direction:column;gap:4px;font-weight:700}
+.out{font-size:1.05rem}.hidden{display:none}
 a{color:var(--accent)}footer{text-align:center;color:var(--muted);font-size:.92rem}
 [lang=en],[lang=zh]{direction:ltr;text-align:left}
 </style>
@@ -23,16 +33,30 @@ a{color:var(--accent)}footer{text-align:center;color:var(--muted);font-size:.92r
 <body>
 <header>
 <div class="logo">رَقْمَة</div>
-<h1>منتجات رقمية مجانية مؤقتًا لسبب خيري وإنساني</h1>
-<p class="sub">مشروع عالمي محايد الدولة بالعربية والإنجليزية والصينية المبسطة، لمساعدة المستقلين وصنّاع المحتوى على إطلاق أول منتج رقمي بصدق ودون وعود دخل.</p>
-<p><span class="badge">مجاني مؤقتًا</span></p>
+<h1 data-ar="منتجات رقمية مجانية مؤقتًا لسبب خيري وإنساني" data-en="Digital products temporarily free for charitable and humanitarian reasons" data-zh="因慈善与人道原因暂时免费的数字产品">منتجات رقمية مجانية مؤقتًا لسبب خيري وإنساني</h1>
+<p class="sub" data-ar="مشروع عالمي محايد الدولة بالعربية والإنجليزية والصينية المبسطة، لمساعدة المستقلين وصنّاع المحتوى على إطلاق أول منتج رقمي بصدق ودون وعود دخل." data-en="A country-neutral project in Arabic, English and Simplified Chinese helping freelancers and creators launch a first digital product honestly, with no income promises." data-zh="一个不隶属于任何国家的项目，提供阿拉伯语、英语和简体中文，帮助自由职业者与创作者诚实地发布第一个数字产品，不承诺收入。">مشروع عالمي محايد الدولة بالعربية والإنجليزية والصينية المبسطة، لمساعدة المستقلين وصنّاع المحتوى على إطلاق أول منتج رقمي بصدق ودون وعود دخل.</p>
+<p><span class="badge" data-ar="مجاني مؤقتًا" data-en="Temporarily free" data-zh="暂时免费">مجاني مؤقتًا</span></p>
+<nav class="toolbar" aria-label="Language / اللغة / 语言">
+<button type="button" class="langbtn" data-lang="ar" aria-pressed="true">العربية</button>
+<button type="button" class="langbtn" data-lang="en" aria-pressed="false">English</button>
+<button type="button" class="langbtn" data-lang="zh" aria-pressed="false">简体中文</button>
+</nav>
 </header>
 <main>
+<div class="toolbar" role="search">
+<label><span data-ar="بحث" data-en="Search" data-zh="搜索">بحث</span> <input id="q" type="search" placeholder="منتج، تسعير، checklist, 定价" aria-label="Search products"></label>
+<button type="button" class="catbtn" data-cat="all" aria-pressed="true" data-ar="الكل" data-en="All" data-zh="全部">الكل</button>
+<button type="button" class="catbtn" data-cat="checklist" aria-pressed="false" data-ar="قوائم فحص" data-en="Checklists" data-zh="清单">قوائم فحص</button>
+<button type="button" class="catbtn" data-cat="kit" aria-pressed="false" data-ar="حقيبات" data-en="Kits" data-zh="工具包">حقيبات</button>
+<button type="button" class="catbtn" data-cat="calculator" aria-pressed="false" data-ar="حاسبات" data-en="Calculators" data-zh="计算器">حاسبات</button>
+</div>
+<p id="noresult" class="hidden" data-ar="لا نتائج مطابقة." data-en="No matching results." data-zh="没有匹配结果。">لا نتائج مطابقة.</p>
+<p>التنزيل مجاني مباشرة، دون دفع ودون اشتراط بريد إلكتروني. <span lang="en">Free direct download, no payment and no email required.</span> <span lang="zh">可直接免费下载，无需付款，也无需电子邮箱。</span></p>
 <div class="grid">
-<article class="card"><h3>قائمة فحص الإطلاق في 7 أيام</h3><p>خطة يوم بيوم قابلة للطباعة والملء، مع حاسبة تسعير مصغرة.</p></article>
-<article class="card"><h3>حقيبة اختيار وتسعير أول منتج</h3><p>30 فكرة مصنفة، ورقة تقييم طلب، تسعير بالحساب، و10 قوالب وصف منتج.</p></article>
-<article class="card"><h3>حقيبة إطلاق منتج رقمي بالذكاء الاصطناعي</h3><p>دليل عملي من 24 صفحة: اختيار، تحقق، تسعير، دفع، إطلاق، أتمتة بموافقة بشرية.</p></article>
-<article class="card"><h3>حاسبة التسعير والتبرعات</h3><p>جدول بصيغ حية للرسوم والاسترداد والضرائب وهدف التبرع الشهري.</p></article>
+<article class="card" data-cat="checklist" data-search="قائمة فحص إطلاق 7 أيام checklist launch 7 day 发布清单"><h3>قائمة فحص الإطلاق في 7 أيام</h3><p>خطة يوم بيوم قابلة للطباعة والملء، مع حاسبة تسعير مصغرة.</p><p class="meta">PDF · مجاني مؤقتًا · <span lang="en">Free temporarily</span> · <span lang="zh">暂时免费</span></p><button type="button" class="dl" data-file="free-7-day-launch-checklist.pdf" data-type="application/pdf" aria-label="تنزيل قائمة فحص الإطلاق في 7 أيام PDF مجانًا">تنزيل مجانًا · <span lang="en">Download free</span> · <span lang="zh">免费下载</span></button></article>
+<article class="card" data-cat="kit" data-search="حقيبة اختيار تسعير منتج product selection pricing kit 产品选择 定价"><h3>حقيبة اختيار وتسعير أول منتج</h3><p>30 فكرة مصنفة، ورقة تقييم طلب، تسعير بالحساب، و10 قوالب وصف منتج.</p><p class="meta">PDF · مجاني مؤقتًا · <span lang="en">Free temporarily</span> · <span lang="zh">暂时免费</span></p><button type="button" class="dl" data-file="product-selection-pricing-kit.pdf" data-type="application/pdf" aria-label="تنزيل حقيبة اختيار وتسعير أول منتج PDF مجانًا">تنزيل مجانًا · <span lang="en">Download free</span> · <span lang="zh">免费下载</span></button></article>
+<article class="card" data-cat="kit" data-search="حقيبة إطلاق منتج رقمي ذكاء اصطناعي ai digital product launch kit 数字产品发布"><h3>حقيبة إطلاق منتج رقمي بالذكاء الاصطناعي</h3><p>دليل عملي من 24 صفحة: اختيار، تحقق، تسعير، دفع، إطلاق، أتمتة بموافقة بشرية.</p><p class="meta">PDF · مجاني مؤقتًا · <span lang="en">Free temporarily</span> · <span lang="zh">暂时免费</span></p><button type="button" class="dl" data-file="ai-digital-product-launch-kit.pdf" data-type="application/pdf" aria-label="تنزيل حقيبة إطلاق منتج رقمي بالذكاء الاصطناعي PDF مجانًا">تنزيل مجانًا · <span lang="en">Download free</span> · <span lang="zh">免费下载</span></button></article>
+<article class="card" data-cat="calculator" data-search="حاسبة تسعير تبرعات pricing donation calculator 定价 捐赠 计算器"><h3>حاسبة التسعير والتبرعات</h3><p>جدول بصيغ حية للرسوم والاسترداد والضرائب وهدف التبرع الشهري.</p><p class="meta">XLSX · مجاني مؤقتًا · <span lang="en">Free temporarily</span> · <span lang="zh">暂时免费</span></p><button type="button" class="dl" data-file="launch-pricing-donation-calculator.xlsx" data-type="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet" aria-label="تنزيل حاسبة التسعير والتبرعات XLSX مجانًا">تنزيل مجانًا · <span lang="en">Download free</span> · <span lang="zh">免费下载</span></button></article>
 </div>
 <section>
 <h2>التبرع يذهب مباشرة إلى المستحقين</h2>
@@ -40,15 +64,69 @@ a{color:var(--accent)}footer{text-align:center;color:var(--muted);font-size:.92r
 <p><a class="btn" href="https://don.sossahel.org/" rel="noopener">تبرع مباشرة عبر SOS SAHEL</a></p>
 <p>عند اكتمال ربط حساب المسؤول وهويته ومزوّد الدفع، تُفعَّل الأسعار وتوزع الأرباح الصافية: 50% جمعية خيرية، 30% استثمار أسهم وسندات بضوابط، 10% تطوير المشروع، 10% احتياطي.</p>
 </section>
+<section id="calculator">
+<h2 data-ar="حاسبة التسعير والتوزيع التوضيحية" data-en="Illustrative pricing & allocation calculator" data-zh="定价与分配示例计算器">حاسبة التسعير والتوزيع التوضيحية</h2>
+<p data-ar="أرقام توضيحية فقط، ليست وعد دخل ولا مبيعات حقيقية. السياسة خاملة حتى توجد إيرادات حقيقية بعد ربط حساب المسؤول وهويته." data-en="Illustrative numbers only — not an income promise and not real sales. The policy stays dormant until real revenue exists after owner verification." data-zh="仅为示例数字，不承诺收入，也不是真实销售。在负责人验证完成并产生真实收入前，该政策不生效。">أرقام توضيحية فقط، ليست وعد دخل ولا مبيعات حقيقية. السياسة خاملة حتى توجد إيرادات حقيقية بعد ربط حساب المسؤول وهويته.</p>
+<div class="calc">
+<label><span data-ar="السعر ($)" data-en="Price ($)" data-zh="价格 ($)">السعر ($)</span><input id="c-price" type="number" min="0" step="0.01" value="29"></label>
+<label><span data-ar="المبيعات شهريًا" data-en="Sales / month" data-zh="每月销量">المبيعات شهريًا</span><input id="c-sales" type="number" min="0" step="1" value="3"></label>
+<label><span data-ar="رسوم المزود %" data-en="Provider fee %" data-zh="服务商费率 %">رسوم المزود %</span><input id="c-feepct" type="number" min="0" step="0.1" value="3.9"></label>
+<label><span data-ar="رسم ثابت لكل عملية ($)" data-en="Fixed fee / sale ($)" data-zh="每笔固定费 ($)">رسم ثابت لكل عملية ($)</span><input id="c-feefixed" type="number" min="0" step="0.01" value="0.40"></label>
+<label><span data-ar="الاسترداد %" data-en="Refunds %" data-zh="退款 %">الاسترداد %</span><input id="c-refund" type="number" min="0" max="100" step="0.1" value="3"></label>
+</div>
+<p class="out" id="c-out" aria-live="polite"></p>
+</section>
+<section>
+<h2 data-ar="الخصوصية وحالة المشروع" data-en="Privacy & project status" data-zh="隐私与项目状态">الخصوصية وحالة المشروع</h2>
+<p data-ar="هذه الصفحة واجهة عامة للتنزيل المجاني؛ لا تجمع أي بريد إلكتروني ولا تستخدم ملفات تعريف ارتباط أو تحليلات تتبع. منصة السوق الكاملة منفصلة وما زالت في الإصلاح والاختبار، والدفع غير متصل حتى يربط المسؤول حسابه وهويته." data-en="This page is a public free-download storefront; it collects no email and uses no tracking cookies or analytics. The full marketplace platform is separate and still in repair and testing, and payments stay disconnected until the responsible owner links their verified account and identity." data-zh="本页面是公开的免费下载门面；不收集电子邮箱，也不使用跟踪 Cookie 或分析。完整市场平台是独立的，仍在修复与测试中；在负责人关联已验证账户与身份之前，支付保持未连接。">هذه الصفحة واجهة عامة للتنزيل المجاني؛ لا تجمع أي بريد إلكتروني ولا تستخدم ملفات تعريف ارتباط أو تحليلات تتبع. منصة السوق الكاملة منفصلة وما زالت في الإصلاح والاختبار، والدفع غير متصل حتى يربط المسؤول حسابه وهويته.</p>
+</section>
 <section lang="en">
 <h2>Raqma — temporarily free digital products</h2>
-<p>A country-neutral project in Arabic, English and Simplified Chinese helping freelancers and creators launch a first digital product honestly, with no income promises. Products are temporarily free for charitable and humanitarian reasons while payment setup and owner verification are completed. Donations go directly to <a href="https://don.sossahel.org/" rel="noopener">SOS SAHEL</a>; no money passes through this project.</p>
+<p>A country-neutral project in Arabic, English and Simplified Chinese helping freelancers and creators launch a first digital product honestly, with no income promises. Products are temporarily free for charitable and humanitarian reasons while payment setup and owner verification are completed. Donations go directly to <a href="https://don.sossahel.org/" rel="noopener">SOS SAHEL</a>; no money passes through this project. Use the free download buttons above — no payment and no email required.</p>
 </section>
 <section lang="zh">
 <h2>数字集市 — 暂时免费的数字产品</h2>
-<p>一个不隶属于任何国家的项目，提供阿拉伯语、英语和简体中文，帮助自由职业者与创作者诚实地发布第一个数字产品，不承诺收入。在支付设置与负责人验证完成之前，产品因慈善与人道原因暂时免费。捐赠请直接通过 <a href="https://don.sossahel.org/" rel="noopener">SOS SAHEL</a> 进行，本项目不经手任何资金。</p>
+<p>一个不隶属于任何国家的项目，提供阿拉伯语、英语和简体中文，帮助自由职业者与创作者诚实地发布第一个数字产品，不承诺收入。在支付设置与负责人验证完成之前，产品因慈善与人道原因暂时免费。捐赠请直接通过 <a href="https://don.sossahel.org/" rel="noopener">SOS SAHEL</a> 进行，本项目不经手任何资金。请使用上方免费下载按钮，无需付款，也无需电子邮箱。</p>
 </section>
 </main>
 <footer>رَقْمَة Raqma 数字集市 — محتوى أصلي، لا وعود دخل، ليست استشارة قانونية أو ضريبية أو استثمارية.</footer>
+<script>
+(function(){
+var lang='ar',cat='all';
+function applyLang(l){lang=l;document.documentElement.lang=l==='zh'?'zh-CN':l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
+document.querySelectorAll('[data-ar]').forEach(function(el){if(el.dataset[l])el.textContent=el.dataset[l];});
+document.querySelectorAll('.langbtn').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.lang===l?'true':'false');});calc();}
+function filter(){var q=document.getElementById('q').value.trim().toLowerCase(),n=0;
+document.querySelectorAll('.card[data-cat]').forEach(function(c){var ok=(cat==='all'||c.dataset.cat===cat)&&(!q||(c.dataset.search+' '+c.textContent).toLowerCase().indexOf(q)>-1);c.classList.toggle('hidden',!ok);if(ok)n++;});
+document.getElementById('noresult').classList.toggle('hidden',n>0);}
+document.querySelectorAll('.langbtn').forEach(function(b){b.addEventListener('click',function(){applyLang(b.dataset.lang);});});
+document.querySelectorAll('.catbtn').forEach(function(b){b.addEventListener('click',function(){cat=b.dataset.cat;document.querySelectorAll('.catbtn').forEach(function(x){x.setAttribute('aria-pressed',x===b?'true':'false');});filter();});});
+document.getElementById('q').addEventListener('input',filter);
+function num(id){var v=parseFloat(document.getElementById(id).value);return isFinite(v)&&v>0?v:0;}
+function fmt(v){return '$'+v.toFixed(2);}
+function calc(){var price=num('c-price'),sales=num('c-sales'),gross=price*sales;
+var fees=gross*num('c-feepct')/100+num('c-feefixed')*sales;
+var refunds=gross*Math.min(num('c-refund'),100)/100;
+var net=Math.max(gross-fees-refunds,0);
+var t={ar:['الإجمالي','الرسوم','الاسترداد','الصافي التوضيحي','خيرية 50%','استثمار 30%','تطوير 10%','احتياطي 10%'],
+en:['Gross','Fees','Refunds','Illustrative net','Charity 50%','Investment 30%','Development 10%','Reserve 10%'],
+zh:['总额','费用','退款','示例净额','慈善 50%','投资 30%','开发 10%','储备 10%']}[lang];
+var vals=[gross,fees,refunds,net,net*.5,net*.3,net*.1,net*.1];
+document.getElementById('c-out').textContent=t.map(function(x,i){return x+': '+fmt(vals[i]);}).join(' · ');}
+['c-price','c-sales','c-feepct','c-feefixed','c-refund'].forEach(function(id){document.getElementById(id).addEventListener('input',calc);});
+document.querySelectorAll('button.dl').forEach(function(b){b.addEventListener('click',function(){
+var orig=b.textContent;b.disabled=true;b.textContent='…';
+fetch('https://raw.githubusercontent.com/Johanne012/raqma-digital-products/main/downloads/'+b.dataset.file+'.b64')
+.then(function(r){if(!r.ok)throw new Error(r.status);return r.text();})
+.then(function(t){var bin=atob(t.replace(/\s/g,''));var bytes=new Uint8Array(bin.length);
+for(var i=0;i<bin.length;i++)bytes[i]=bin.charCodeAt(i);
+var url=URL.createObjectURL(new Blob([bytes],{type:b.dataset.type}));
+var a=document.createElement('a');a.href=url;a.download=b.dataset.file;document.body.appendChild(a);a.click();a.remove();
+setTimeout(function(){URL.revokeObjectURL(url);},4000);})
+.catch(function(){window.open('https://github.com/Johanne012/raqma-digital-products/tree/main/downloads','_blank');})
+.finally(function(){b.disabled=false;b.textContent=orig;});});});
+calc();filter();
+})();
+</script>
 </body>
 </html>

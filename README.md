@@ -21,6 +21,12 @@ Products are **temporarily free for charitable and humanitarian reasons** while 
 3. حقيبة إطلاق منتج رقمي بالذكاء الاصطناعي — AI Digital Product Launch Kit — AI 数字产品发布工具包
 4. حاسبة التسعير والتبرعات — Pricing & Donation Calculator — 定价与捐赠计算器
 
+التنزيلات المجانية الحقيقية متاحة من الموقع الحي https://raqma-digital-products.vercel.app دون دفع ودون اشتراط بريد. ملفات PDF/XLSX مخزنة في مجلد downloads بصيغة Base64 نصية (.b64) لأن أداة الدفع الحالية تقبل UTF-8 فقط؛ زر التنزيل في الموقع يفك ترميزها في المتصفح وينزّل الملف الأصلي. يُستبدل هذا بمسار Git LFS أو إصدارات GitHub عند توفره.
+
+Real free downloads are available from the live site https://raqma-digital-products.vercel.app with no payment and no email required. The PDF/XLSX files are stored in downloads/ as Base64 text (.b64) because the current push tool accepts UTF-8 only; the site download button decodes them in the browser and saves the original file. This will move to Git LFS or GitHub Releases when available.
+
+真实的免费下载可在网站 https://raqma-digital-products.vercel.app 获取，无需付款，也无需电子邮箱。PDF/XLSX 文件以 Base64 文本（.b64）存放在 downloads/ 中，因为当前推送工具仅接受 UTF-8；网站下载按钮会在浏览器中解码并保存原始文件。待 Git LFS 或 GitHub Releases 可用后将迁移。
+
 ## التبرع المباشر | Direct donation | 直接捐赠
 
 من أراد التبرع فليتبرع مباشرة عبر صفحة SOS SAHEL الرسمية، فلا يمر أي مال بهذا المشروع:
@@ -47,6 +53,14 @@ https://don.sossahel.org/
 - 将负责人的账户与身份与记录商家支付服务商及收款银行关联。
 - 仅在验证完成后启用价格；净利润分配为：50% 慈善、30% 股票/债券投资（受约束）、10% 项目开发、10% 储备。在真实收入出现前该政策不生效。
 - 任何转账前直接向慈善机构获取官方账户信息，并在首次转账前重新核实。
+
+## الخصوصية والحالة | Privacy & status | 隐私与状态
+
+صفحة الهبوط واجهة عامة فيها بحث وتصنيفات وتبديل لغة وحاسبة توضيحية وتنزيلات مجانية حقيقية؛ لا تجمع بريدًا ولا تستخدم تتبعًا. منصة السوق الكاملة منفصلة وما زالت في الإصلاح والاختبار. انظر [LICENSE.md](LICENSE.md) لشروط الاستخدام.
+
+The landing page is a public storefront with search, categories, language toggle, an illustrative calculator and real free downloads; it collects no email and uses no tracking. The full marketplace platform is separate and still in repair and testing. See [LICENSE.md](LICENSE.md) for usage terms.
+
+落地页是公开门面，包含搜索、分类、语言切换、示例计算器和真实免费下载；不收集邮箱，也不跟踪。完整市场平台是独立的，仍在修复与测试中。使用条款见 [LICENSE.md](LICENSE.md)。
 
 ## ملاحظات صدق | Honesty notes | 诚信说明
 
