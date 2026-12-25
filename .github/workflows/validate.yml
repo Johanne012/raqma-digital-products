@@ -1,0 +1,62 @@
+name: Validate Raqma static storefront
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  static-validation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Validate downloads and local links
+        run: |
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          import zipfile
+
+          root = Path(".")
+          html = (root / "index.html").read_text(encoding="utf-8")
+
+          class Links(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.downloads = []
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == "a" and "download" in a and a.get("href"):
+                      self.downloads.append(a["href"])
+
+          parser = Links()
+          parser.feed(html)
+          assert len(parser.downloads) == 4, f"Expected 4 download links, got {len(parser.downloads)}"
+          for href in parser.downloads:
+              path = root / href.lstrip("/")
+              assert path.is_file(), f"Missing download: {href}"
+              data = path.read_bytes()
+              if path.suffix == ".pdf":
+                  assert data.startswith(b"%PDF-"), f"Invalid PDF header: {href}"
+              elif path.suffix == ".xlsx":
+                  assert data.startswith(b"PK"), f"Invalid XLSX/ZIP header: {href}"
+                  with zipfile.ZipFile(path) as book:
+                      assert book.testzip() is None, f"Corrupt XLSX archive: {href}"
+              else:
+                  raise AssertionError(f"Unexpected download type: {href}")
+          print("Validated 4 real downloadable assets.")
+          PY
+      - name: Check inline JavaScript syntax
+        run: |
+          python - <<'PY'
+          import re
+          from pathlib import Path
+          html = Path("index.html").read_text(encoding="utf-8")
+          scripts = re.findall(r"<script[^>]*>(.*?)</script>", html, flags=re.S|re.I)
+          assert scripts, "No inline script found"
+          Path("/tmp/raqma-inline.js").write_text("\n".join(scripts), encoding="utf-8")
+          PY
+          node --check /tmp/raqma-inline.js
