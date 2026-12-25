@@ -21,11 +21,11 @@ Products are **temporarily free for charitable and humanitarian reasons** while 
 3. حقيبة إطلاق منتج رقمي بالذكاء الاصطناعي — AI Digital Product Launch Kit — AI 数字产品发布工具包
 4. حاسبة التسعير والتبرعات — Pricing & Donation Calculator — 定价与捐赠计算器
 
-التنزيلات المجانية الحقيقية متاحة من الموقع الحي https://raqma-digital-products.vercel.app دون دفع ودون اشتراط بريد. ملفات PDF/XLSX مخزنة في مجلد downloads بصيغة Base64 نصية (.b64) لأن أداة الدفع الحالية تقبل UTF-8 فقط؛ زر التنزيل في الموقع يفك ترميزها في المتصفح وينزّل الملف الأصلي. يُستبدل هذا بمسار Git LFS أو إصدارات GitHub عند توفره.
+التنزيلات المجانية الحقيقية متاحة من الموقع الحي https://raqma-digital-products.vercel.app دون دفع ودون اشتراط بريد. ملفات PDF/XLSX الحقيقية موجودة في مجلد downloads بصيغها الأصلية، وأزرار التنزيل في الموقع ترتبط بها مباشرة.
 
-Real free downloads are available from the live site https://raqma-digital-products.vercel.app with no payment and no email required. The PDF/XLSX files are stored in downloads/ as Base64 text (.b64) because the current push tool accepts UTF-8 only; the site download button decodes them in the browser and saves the original file. This will move to Git LFS or GitHub Releases when available.
+Real free downloads are available from the live site https://raqma-digital-products.vercel.app with no payment and no email required. The real PDF/XLSX files live in downloads/ in their original formats, and the site download buttons link to them directly.
 
-真实的免费下载可在网站 https://raqma-digital-products.vercel.app 获取，无需付款，也无需电子邮箱。PDF/XLSX 文件以 Base64 文本（.b64）存放在 downloads/ 中，因为当前推送工具仅接受 UTF-8；网站下载按钮会在浏览器中解码并保存原始文件。待 Git LFS 或 GitHub Releases 可用后将迁移。
+真实的免费下载可在网站 https://raqma-digital-products.vercel.app 获取，无需付款，也无需电子邮箱。真实的 PDF/XLSX 文件以原始格式存放在 downloads/ 中，网站下载按钮直接链接到这些文件。
 
 ## التبرع المباشر | Direct donation | 直接捐赠
 
@@ -56,11 +56,11 @@ https://don.sossahel.org/
 
 ## الخصوصية والحالة | Privacy & status | 隐私与状态
 
-صفحة الهبوط واجهة عامة فيها بحث وتصنيفات وتبديل لغة وحاسبة توضيحية وتنزيلات مجانية حقيقية؛ لا تجمع بريدًا ولا تستخدم تتبعًا. منصة السوق الكاملة منفصلة وما زالت في الإصلاح والاختبار. انظر [LICENSE.md](LICENSE.md) لشروط الاستخدام.
+صفحة الهبوط واجهة عامة فيها بحث وتصنيفات وتبديل لغة كامل لكل عناصر الواجهة وحاسبة توضيحية وتنزيلات مجانية حقيقية؛ لا تجمع بريدًا ولا تستخدم تتبعًا. الحاسبة: الإجمالي = السعر × المبيعات، الرسوم = الإجمالي × نسبة المزود + الرسم الثابت × المبيعات، الاسترداد = الإجمالي × نسبته، احتياطي الضرائب = (الإجمالي − الرسوم − الاسترداد، بحد أدنى صفر) × نسبته، والصافي التوضيحي بعد ذلك كله يقسم 50/30/10/10؛ لا تشمل تكاليف أخرى، واحتياطي الضرائب تقدير المستخدم لا الضريبة الفعلية. منصة السوق الكاملة منفصلة وما زالت في الإصلاح والاختبار. المحتوى ملكية خاصة بجميع الحقوق محفوظة، وليس مفتوح المصدر؛ انظر [LICENSE.md](LICENSE.md).
 
-The landing page is a public storefront with search, categories, language toggle, an illustrative calculator and real free downloads; it collects no email and uses no tracking. The full marketplace platform is separate and still in repair and testing. See [LICENSE.md](LICENSE.md) for usage terms.
+The landing page is a public storefront with search, categories, a full language toggle for every UI element, an illustrative calculator and real free downloads; it collects no email and uses no tracking. Calculator: gross = price × sales; fees = gross × provider % + fixed fee × sales; refunds = gross × refund %; tax reserve = (gross − fees − refunds, minimum zero) × tax-reserve %; the illustrative net after all of these is split 50/30/10/10. Other costs are excluded, and the tax reserve is a user estimate, not actual tax. The full marketplace platform is separate and still in repair and testing. Content is proprietary, all rights reserved, not open source; see [LICENSE.md](LICENSE.md).
 
-落地页是公开门面，包含搜索、分类、语言切换、示例计算器和真实免费下载；不收集邮箱，也不跟踪。完整市场平台是独立的，仍在修复与测试中。使用条款见 [LICENSE.md](LICENSE.md)。
+落地页是公开门面，包含搜索、分类、覆盖所有界面元素的完整语言切换、示例计算器和真实免费下载；不收集邮箱，也不跟踪。计算器：总额 = 价格 × 销量；费用 = 总额 × 服务商费率 + 每笔固定费 × 销量；退款 = 总额 × 退款比例；税务储备 =（总额 − 费用 − 退款，最低为零）× 税务储备比例；扣除以上全部后的示例净额按 50/30/10/10 分配。不包括其他成本，税务储备是用户估计值，并非实际税额。完整市场平台是独立的，仍在修复与测试中。内容为专有内容，保留所有权利，并非开源；见 [LICENSE.md](LICENSE.md)。
 
 ## ملاحظات صدق | Honesty notes | 诚信说明
 
