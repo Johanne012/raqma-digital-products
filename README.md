@@ -33,6 +33,16 @@ Real free downloads are available from the live site https://raqma-digital-produ
 
 真实的免费下载可在网站 https://raqma-digital-products-linked.vercel.app 获取，无需付款，也无需电子邮箱。真实的 PDF/XLSX 文件以原始格式存放在 downloads/ 中，网站下载按钮直接链接到仓库中的这些文件。
 
+## منصة السوق الكاملة | Full marketplace platform | 完整市场平台
+
+المتجر العام مرتبط بمنصة سوق رَقْمَة الكاملة (تصفح ثلاثي اللغة، منتجات مجانية مؤقتًا لسبب خيري وإنساني، تنزيل مجاني وحاسبة). لوحات المالك والمدير والبائع خاصة ولا تعمل لزوار الرابط العام، والدفع غير متصل حتى يربط المسؤول حسابه الموثق وهويته.
+
+The public storefront links to the full Raqma marketplace platform (trilingual browsing, products temporarily free for charitable and humanitarian reasons, free downloads and a calculator). Owner, admin and seller dashboards are private and do not work for public-link visitors, and payments stay disconnected until the responsible owner links their verified account and identity.
+
+公开门面已链接至完整的 Raqma 市场平台（三语浏览、因慈善与人道原因暂时免费的产品、免费下载与计算器）。所有者、管理员与卖家仪表板为私有，公开链接访客无法使用；在负责人关联已验证账户与身份之前，支付保持未连接。
+
+https://muse.ai/s/swq-lmntjt-lrqmy-2-xrxy6xexvvxdsxqir/wb_RSdaUI7A3vRTr-gVz80k8s2q0tlFeTPs3hr5PiFU
+
 ## التبرع المباشر | Direct donation | 直接捐赠
 
 من أراد التبرع فليتبرع مباشرة عبر صفحة SOS SAHEL الرسمية، فلا يمر أي مال بهذا المشروع:
