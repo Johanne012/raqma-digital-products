@@ -21,11 +21,11 @@ Products are **temporarily free for charitable and humanitarian reasons** while 
 3. حقيبة إطلاق منتج رقمي بالذكاء الاصطناعي — AI Digital Product Launch Kit — AI 数字产品发布工具包
 4. حاسبة التسعير والتبرعات — Pricing & Donation Calculator — 定价与捐赠计算器
 
-التنزيلات المجانية الحقيقية متاحة من الموقع الحي https://raqma-digital-products.vercel.app دون دفع ودون اشتراط بريد. ملفات PDF/XLSX الحقيقية موجودة في مجلد downloads بصيغها الأصلية، وأزرار التنزيل في الموقع ترتبط بها مباشرة.
+التنزيلات المجانية الحقيقية متاحة من الموقع الحي https://raqma-digital-products.vercel.app دون دفع ودون اشتراط بريد. ملفات PDF/XLSX الحقيقية موجودة في مجلد downloads بصيغها الأصلية، وأزرار التنزيل في الموقع ترتبط بها مباشرة في المستودع.
 
-Real free downloads are available from the live site https://raqma-digital-products.vercel.app with no payment and no email required. The real PDF/XLSX files live in downloads/ in their original formats, and the site download buttons link to them directly.
+Real free downloads are available from the live site https://raqma-digital-products.vercel.app with no payment and no email required. The real PDF/XLSX files live in downloads/ in their original formats, and the site download buttons link directly to them in the repository.
 
-真实的免费下载可在网站 https://raqma-digital-products.vercel.app 获取，无需付款，也无需电子邮箱。真实的 PDF/XLSX 文件以原始格式存放在 downloads/ 中，网站下载按钮直接链接到这些文件。
+真实的免费下载可在网站 https://raqma-digital-products.vercel.app 获取，无需付款，也无需电子邮箱。真实的 PDF/XLSX 文件以原始格式存放在 downloads/ 中，网站下载按钮直接链接到仓库中的这些文件。
 
 ## التبرع المباشر | Direct donation | 直接捐赠
 
