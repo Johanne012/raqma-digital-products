@@ -1,2 +1,66 @@
-# raqma-digital-products
-Raqma digital products landing page - temporarily free for charitable reasons, multi-language (AR/EN/ZH)
+# رَقْمَة | Raqma | 数字集市
+
+مشروع منتجات رقمية عالمي محايد الدولة، بثلاث لغات: العربية والإنجليزية والصينية المبسطة.
+
+A country-neutral digital-products project in Arabic, English and Simplified Chinese.
+
+一个面向全球、不隶属于任何国家数字产品项目，提供阿拉伯语、英语和简体中文。
+
+## الحالة الحالية | Current status | 当前状态
+
+المنتجات **مجانية مؤقتًا لسبب خيري وإنساني** ريثما يكتمل إعداد مزوّد الدفع وربط حساب المسؤول وهويته. لا توجد مبيعات أو تبرعات عبر هذا المشروع حاليًا.
+
+Products are **temporarily free for charitable and humanitarian reasons** while payment-provider setup and responsible-owner verification are completed. No sales or donations pass through this project at present.
+
+在支付服务商设置及负责人身份验证完成之前，产品**因慈善与人道原因暂时免费**。目前本项目不经手任何销售或捐款。
+
+## المنتجات | Products | 产品
+
+1. قائمة فحص إطلاق منتج رقمي في 7 أيام — 7-Day Digital Product Launch Checklist — 7 天数字产品发布清单
+2. حقيبة اختيار وتسعير أول منتج رقمي — Product Selection & Pricing Kit — 产品选择与定价工具包
+3. حقيبة إطلاق منتج رقمي بالذكاء الاصطناعي — AI Digital Product Launch Kit — AI 数字产品发布工具包
+4. حاسبة التسعير والتبرعات — Pricing & Donation Calculator — 定价与捐赠计算器
+
+## التبرع المباشر | Direct donation | 直接捐赠
+
+من أراد التبرع فليتبرع مباشرة عبر صفحة SOS SAHEL الرسمية، فلا يمر أي مال بهذا المشروع:
+
+Donations go directly to SOS SAHEL's official page; no money passes through this project:
+
+捐赠请直接通过 SOS SAHEL 官方页面进行，本项目不经手任何资金：
+
+https://don.sossahel.org/
+
+## خارطة الطريق | Roadmap | 路线图
+
+- إكمال إصلاحات المنصة واختبار كل مساراتها.
+- ربط حساب المسؤول وهويته لدى مزوّد دفع «تاجر مسجل» وبنك الاستلام.
+- تفعيل الأسعار عند اكتمال التحقق، مع سياسة توزيع صافي الربح: 50% جمعية خيرية، 30% استثمار أسهم وسندات بضوابط، 10% تطوير المشروع، 10% احتياطي. السياسة خاملة حتى توجد إيرادات حقيقية.
+- الحصول على بيانات حساب رسمية مباشرة من الجمعية قبل أي تحويل، وإعادة التحقق قبل كل تحويل أول.
+
+- Complete platform repairs and test every flow.
+- Link the responsible owner's account and identity with a merchant-of-record payment provider and payout bank.
+- Enable prices only after verification, with net-profit allocation: 50% charity, 30% stocks/bonds under guardrails, 10% project development, 10% reserve. Dormant until real revenue exists.
+- Obtain official account details directly from the charity before any transfer, and re-verify before the first transfer.
+
+- 完成平台修复并测试所有流程。
+- 将负责人的账户与身份与记录商家支付服务商及收款银行关联。
+- 仅在验证完成后启用价格；净利润分配为：50% 慈善、30% 股票/债券投资（受约束）、10% 项目开发、10% 储备。在真实收入出现前该政策不生效。
+- 任何转账前直接向慈善机构获取官方账户信息，并在首次转账前重新核实。
+
+## ملاحظات صدق | Honesty notes | 诚信说明
+
+- لا وعود دخل، ولا أرقام مبيعات أو تبرعات مخترعة.
+- المحتوى أصلي، ومستوحى وظيفيًا فقط من منصات معروفة دون نسخ علامات أو نصوص أو تصاميم.
+- الصينية لم يراجعها ناطق أصلي بعد؛ يُفضّل ذلك قبل توزيع واسع بالصينية.
+- ليست استشارة قانونية أو ضريبية أو استثمارية.
+
+- No income promises and no invented sales or donation figures.
+- Original content, functionally inspired only, with no copied brands, text or designs.
+- Chinese has not yet been native-speaker reviewed; review is recommended before wide Chinese distribution.
+- Not legal, tax or investment advice.
+
+- 不承诺收入，不编造销售或捐赠数字。
+- 内容为原创，仅在功能上受启发，不复制品牌、文本或设计。
+- 中文尚未经母语者审校；在大规模中文分发前建议审校。
+- 本项目不构成法律、税务或投资建议。
